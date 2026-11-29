@@ -1,0 +1,37 @@
+[versions]
+commons-codec = "1.23.0"
+detekt = "2.0.0-alpha.6"
+java = "25"
+project = "0.1.0"
+kotlin = "2.4.20"
+kotest = "6.1.11"
+maven-publish = "0.37.0"
+postgres-image = "18.7-trixie"
+resilience4j = "2.3.0"
+spring-boot = "4.2.0"
+
+[libraries]
+commons-codec = { module = "commons-codec:commons-codec", version.ref = "commons-codec" }
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+maven-publish-plugin = { module = "com.vanniktech:gradle-maven-publish-plugin", version.ref = "maven-publish" }
+kotest-runner = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+kotest-assertions = { module = "io.kotest:kotest-assertions-core", version.ref = "kotest" }
+resilience4j-ratelimiter = { module = "io.github.resilience4j:resilience4j-ratelimiter", version.ref = "resilience4j" }
+spring-boot-bom = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "spring-boot" }
+
+assertj-core = { module = "org.assertj:assertj-core" }
+junit-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+kotlin-reflect = { module = "org.jetbrains.kotlin:kotlin-reflect" }
+micrometer-core = { module = "io.micrometer:micrometer-core" }
+postgresql = { module = "org.postgresql:postgresql" }
+spring-boot-starter-jdbc = { module = "org.springframework.boot:spring-boot-starter-jdbc" }
+spring-boot-test = { module = "org.springframework.boot:spring-boot-test" }
+spring-jdbc = { module = "org.springframework:spring-jdbc" }
+testcontainers-postgresql = { module = "org.testcontainers:testcontainers-postgresql" }
+
+[bundles]
+kotest = ["kotest-runner", "kotest-assertions"]
+
+[plugins]
+detekt = { id = "dev.detekt", version.ref = "detekt" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

@@ -1,0 +1,8 @@
+style:
+  active: true
+  MaxLineLength:
+    active: true
+    maxLineLength: 100
+    excludePackageStatements: false
+    excludeImportStatements: false
+    excludeRawStrings: false
