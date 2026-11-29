@@ -45,7 +45,7 @@ mavenPublishing {
 }
 
 val javadocArchive = tasks.named<Jar>("emptyJavadocJar") {
-    from(rootProject.layout.projectDirectory.file("QUICKSTART.en.md"))
+    from(rootProject.layout.projectDirectory.file("README.md"))
 }
 
 tasks.named("assemble") {
